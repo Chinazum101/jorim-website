@@ -3,7 +3,7 @@
     <head>
         <title> jorim.com.ng</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/favicon-icon" href="favicon.ico">
 
         <style type="text/css">
                @font-face {
@@ -18,6 +18,15 @@
             font-family: 'Cream Cake';
             src: url('Cream Cake.otf') format('opentype');
         }
+        .home{
+           padding: 32px 24px;
+         }
+        *{
+              box-sizing: border-box;
+              margin: 0;
+              padding: 0;
+
+        }
             .content-box {
     width: 90%; 
     max-width: 1200px;
@@ -25,114 +34,205 @@
     padding: 20px;
 }
 
-           ul, header, footer{
+           ul{
+                color:antiquewhite;
+                background-color: rgba(222, 184, 135, 0.562);
                 border-style:solid;
                 border-color:#b598e4;
                 padding:8px;
-              font-family:'Poppins', sans-serif} 
-              ul li:hover {
-  transform: scale(1.05);
-  transition: transform 0.3s ease;
-  color: #7b55ffda;
-}
-.scrolling-text {
-  white-space: nowrap;
-  animation: scrollLeft 20s linear infinite;
-  color:#7b55ffda;
-                 font-family:'Poppins', sans-serif;        
-}
+              font-family:'Poppins', sans-serif;
+            } 
 
-@keyframes scrollLeft {
-  from { transform: translateX(100%); }
-  to { transform: translateX(-100%); }
-}
-
-    
-                    h1{
-                color:#7b55ffda;
-                text-align:center;
+            h1{
+                color:burlywood;
+                font-size: 19px;
+                text-align:left;
                 padding:8px;
                 font-family: 'Sauce Tomato',sans-serif;          
             }
             body{
             font-family: 'Roboto', sans-serif;
             background: linear-gradient(135deg, white, antiquewhite, plum);
-  min-height: 100vh;
-               }
+            min-height: 100vh;
+            scroll-behavior: smooth;
+           }
 
            
             p{
-                color:#af6affc7;
+                color:whitesmoke;
                 text-align:center;
             }
             ul{
-                color: #7b55ffda;
+                color: antiquewhite;
+                background-color: rgba(222, 184, 135, 0.562);
+                padding: 8px;
+                font-family: 'Poppins', sans-serif;
+                border-style: solid;
+                border-color: #b598e4;
             }
             h3{
-                color:#866affda;
+                padding: 6px;
+                margin: 20px auto;
+                color:purple;
                 text-align:center;
-                font-family: 'Sauce Tomato',sans-serif; 
+                font-family: 'Sauce Tomato',sans-serif;
+                
             }
             blockquote{
-              background-color: white;
+              background-color: plum;
+              color:antiquewhite;
               border-radius: 10px;
-              box-shadow: 0 4px 8px                     rgba(0,0,0,0.1);
-              padding: 20px;
+              padding: 8px;
               margin: 20px auto;
               max-width: 80%;
               text-align:center;
             }
-            footer{
-              background-color:#ab60c0;
-              padding:10px;
-              text-align: center;
-              font-size:10px;
-              box-shadow:0 4px 8px black;
-            }
-            p3{
-                color:white;
-                
-            }
-            p, ul, li, blockquote, p3 {
+            p,ul,li,blockquote{
               font-family:'Oswald',sans-serif;
                 line-height: 1.6;
             }
+            header{
+              isolation: isolate;
+              background-color:rgba(221, 160, 221, 0.781);
+              color:transparent;
+              padding:8px 24px;
+              font-size:9px;
+              box-shadow:0 4px 8px black;
+              height: 40px;
+              border-color: transparent;
+              z-index: 9999;
+              position:fixed;
+              top:0;
+              width:fit-content;
+              top: 0;
+              left: 0;
+              right: 0;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              gap: 90px;
+              box-sizing: border-box;
+              margin: 0 auto;
+            }
+            p, ul, li, blockquote{
+              font-family:'Playfair Display',sans-serif;
+                line-height: 1.6;
+            }
             .image{
-              box-shadow: 0 4px 8px black;
-              max-width: 100%;
-              height: auto;
+              display: block;
+              box-shadow: 0 4px 8px rgba(221, 136, 255, 0.4);
+              height: 100px;
+              width:100px;
+              object-fit: cover;
+              border-radius: 50%;
+              border:3px solid antiquewhite;
+              outline: 2px solid burlywood;
+              outline-offset: 4px;
             }
              .click-btn{
-           background-color:#ab60c0;
-           color: plum;
-           padding:14px;
+           background-color:transparent;
+           color:white;
+           padding:6px 12px;
            border-radius: 8px;
-           border: none;
-           font-size: 16px;
+           border: 1px solid rgba(225, 225, 255, 0.4);
+           font-size: 14px;
+           cursor: pointer;
            width:auto;
         }
         .click-btn:hover{
-            background-color: purple;
-
+            background-color: plum;
         }
+        .click-btn.active{
+            background-color: plum;
+            border-color: white;
+            color:white;
+        }
+        .hd{         
+          background-color: transparent;
+          color:antiquewhite;
+          border:none;
+          border-radius: 8px;
+          font-size: 16px;
+          padding: 10px 24px;
+          width:auto;
+          font-family: 'Sauce Tomato', sans-serif;
+          cursor: pointer;
+        }
+        .hd:hover{
+         background-color: antiquewhite;
+          color: brown;
+        }
+        .intro{
+       background-color:plum;
+         border-radius:7px;
+         color:antiquewhite;
+         font-family: 'Puffberry-Demo', sans-serif;
+         font-size: 14px;
+         width: auto;
+        }
+        .start{
+          align-items: center;
+          padding-top: 50px;
+          position: relative;
+         background-image: url(bakery-products-white-table.jpg);
+         background-size:cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          min-height: 60vh;
+          display: flex;
+          flex-direction: column;
+           justify-content: center;
+        }
+        .start::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          height: 100%;
+          width: 100%;
+          background-color: rgba(221, 160, 221, 0.644); 
+          z-index: 0; 
+        }
+        .start *{
+          position:relative;
+          z-index: 1;
+        }
+        .start .hero-content{
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 16px;
+          z-index: 1;
+          position: relative;
+        }
+  
         </style>
        
     </head>
     <body>
-        <h1 >What we are all about! </h1>
-        <div class="scroll-container">
-  <div class="scrolling-text">
-    Welcome to JORIM🥨🥨🍞🍞 
-  </div>
-</div>
+      <header>        
+<button  class="click-btn"  onclick="window.location.href='jorimhome.html'">Home</button>
+<button  class="click-btn"  onclick="window.location.href='about.html'">About</button>
+<button  class="click-btn"  onclick="window.location.href='contact.html'">Contact</button>
+</header>
+
+      <div class="start">
+        <div class="hero-content"> 
+     <img class="image" src="logo..png">
+     <button class="hd" onclick="window.location.href='mailto:jorimgrace@gmail.com?subject=Order Placement'">Book/Order here</button>
+     </div></div>
+     
+        <br> <br>
+
 <div class="home">
-            <p>
+            <p class="intro">
                 ​At JO'RIM, we believe that food is more than just sustenance, it's a celebration of flavor, family, and tradition. Whether you are looking for the perfect centerpiece cake for a special occasion or a full-course catered spread for your next big event, we bring passion and precision to every dish we create.
-            </p>
-<img class="image" src="build.png" max-width="100%" height="900px">      
+            </br>
+        </p>
             <h3> <strong>What we do.</strong></h3>
-            <p>We specialize in a fusion of exquisite confectionery and professional catering services, ensuring that your guests leave with a smile.
-<ul>
+            <p class="intro">We specialize in a fusion of exquisite confectionery and professional catering services, ensuring that your guests leave with a smile.
+</div>
+              <ul>
     <li><b>Custom Confectioneries: </b>From signature cakes and pastries to gourmet desserts, our sweets are handcrafted using the finest ingredients.
   </li>
   <li><b>Full-Service Catering: </b>We provide diverse menus tailored to weddings, corporate events, birthdays, and private parties.
@@ -152,15 +252,9 @@
 </li>
 </ul>
 
-<blockquote>"Our mission is simple: To provide delicious, high-quality food that brings people together."
+<blockquote>"Our mission is simple: To provide delicious, high quality food that brings people together."
 </blockquote>
 </p></div>
-<footer><p3>© JO'RIM CONFECTIONARY AND CATERING SERVICES 2026. </br>
-ALL RIGHTS RESERVED </br>
-<button  class="click-btn"  onclick="window.location.href='jorimhome.html'">Home</button>
-<button  class="click-btn"  onclick="window.location.href='about.html'">About</button>
-<button  class="click-btn"  onclick="window.location.href='contact.html'">Contact</button>
 
-</p3></footer>
     </body>
 </html
