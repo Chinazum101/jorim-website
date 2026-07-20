@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/favicon-icon" href="favicon.ico">
+    <title>FAQ Page</title>
+    <style type="text/css">
+               @font-face {
+            font-family: 'Sauce Tomato';
+            src: url('Sauce Tomato.otf') format('opentype');
+        }
+             @font-face {
+            font-family: 'Puffberry-Demo';
+            src: url('Puffberry-Demo.ttf') format('truetype');
+        }
+          @font-face {
+            font-family: 'Cream Cake';
+            src: url('Cream Cake.otf') format('opentype');
+        }
+        body{
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, white, antiquewhite, plum);
+            min-height: 100vh;
+            scroll-behavior: smooth;
+           }
+           h1{
+            color: purple;
+            text-align: center;
+            font-size: 30pt;
+           }
+              footer p{
+                color:white;
+                font-family: 'Poppins',sans-serif;
+            }
+            .click-btn{
+           background-color:#ab60c0;
+           color: plum;
+           padding:14px;
+           border-radius: 8px;
+           border: none;
+           font-size: 16px;
+           width:auto;
+           cursor: pointer;
+        }
+        .click-btn:hover{
+            background-color: purple;
+        }
+        footer{
+              background-color:#ab60c0;
+              padding:10px;
+              text-align: center;
+              font-size:10px;
+              box-shadow:0 4px 8px black;
+              margin-top: 30px;
+            }            
+            .image{
+              display: block;
+              box-shadow: 0 4px 8px rgba(221, 136, 255, 0.4);
+              height: 100px;
+              width:100px;
+              object-fit: cover;
+              border-radius: 50%;
+              border:1px solid antiquewhite;
+              outline: 2px solid burlywood;
+              outline-offset: 4px;
+            }
+            .image:hover{
+                 display: block;
+              box-shadow: 0 4px 8px rgba(221, 136, 255, 0.4);
+              height: 200px;
+              width:200px;
+              object-fit: cover;
+              border-radius: 50%;
+              border:1px solid antiquewhite;
+              outline: 2px solid purple;
+              outline-offset: 4px;
+            }
+          .start{
+          align-items: center;
+          padding-top: 50px;
+          position: relative;
+         background-image: url(bakery-products-white-table.jpg);
+         background-size:cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          min-height: 60vh;
+          display: flex;
+          flex-direction: column;
+           justify-content: center;
+           border: none;
+           margin: none;
+        }
+        .start::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          height: 100%;
+          width: 100%;
+          background-color: rgba(221, 160, 221, 0.644); 
+          z-index: 0; 
+        }
+        .start *{
+          position:relative;
+          z-index: 1;
+        }
+        .start .hero-content{
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 16px;
+          z-index: 1;
+          position: relative;
+        }
+        #answer,ul{
+            color: rgb(209, 105, 209);
+            margin-left: 14px;
+            font-size: 10pt;
+            font-family: 'Sauce Tomato',sans-serif;
+        }
+        summary{
+            background: linear-gradient(135deg, white, rgb(255, 179, 251), plum);
+            color: #ab60c0;
+            border-color: purple;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            list-style: none;
+            margin: 0 auto;
+            padding: 20px;
+            max-width: 600px;
+            border-radius: 10px;
+            font-size: 14pt;
+            margin-bottom: 20px;
+            margin-top: 14px;
+        }
+        summary::-webkit-details-marker {
+            display: none;
+        }
+        summary::after {
+            content: '▼';
+            transition: transform 0.2s ease;
+        }
+        details[open] summary::after {
+            transform: rotate(270deg);
+            color: purple;
+        }
+        summary:hover{
+            background-color: purple;
+            cursor: pointer;
+        }
+        .cont{
+            text-decoration: none;
+            background-color: plum;
+            border-radius: 10px;
+            width: fit-content;
+            border-style: inset;
+            border-color: purple;
+            margin-left: 50%;
+        }
+        .cont:hover{
+            background-color: white;
+        }
+        .cont::after{
+            transition: transform 0.2s ease-in-out;
+            transform: rotate(360deg);
+        }
+    </style>
+</head>
+<body>
+   <div class="start">
+        <div class="hero-content"> 
+     <h1>F.A.Q.</h1>  
+     <img class="image" src="logo..png">
+    </div></div>
+    <details>
+        <summary>What areas do you deliver/cater to?</summary>
+        <p id="answer">Jo'rim delivers in the following areas:
+            <ul>
+                <li>Catering services and purchases,</li>
+                <li>Event planning and decorative services,</li>
+                <li>Consulatation,</li>
+                <li>Training services,</li>
+                <li>And lots more...</li>
+            </ul>
+        </p>
+    </details>
+        <details>
+        <summary>How far in advance do I need to place an order?</summary>
+        <p id="answer">Realistically, it is preferred that one should place their order at least 24 hours before it is needed.</p>
+    </details>
+           <details>
+        <summary>Do you cater for for small events(birthdays, get-together) or only large ones(weddings, corporate events)?</summary>
+        <p id="answer">Yes, Jo'rim offers services for both types of events whether small or large.</p>
+    </details>
+           <details>
+        <summary>What's your minimum order size?</summary>
+        <p id="answer">Our minimum order size is the chops pack which is just #700.</p>
+    </details>
+           <details>
+        <summary>Can I customize a menu for dietary needs(vegetarian,allergies)?</summary>
+        <p id="answer">Of course, Jo'rim not only provides a customized menu to for customer's 
+            cravings or specifications, we also provide food consultation services for customers depending on their choice.</p>
+    </details>
+           <details>
+        <summary>Do you provide serving staff/equipment or just the food?</summary>
+        <p id="answer">We provide both these services at Jo'rim.</p>
+    </details>
+           <details>
+        <summary>What's your payment and deposit policy?</summary>
+        <p id="answer">Our policies are simple, on enquiry via e-mail, an account will be sent to the customer 
+            after verifications and due processes, there, the 
+            customer can make a purchase of their desires.</p>
+    </details>
+    <details>
+        <summary>Do you tasting before order?</summary>
+        <p id="answer">At Jo'rim, we are confident in our services, hence, the real tasting wil be done after the order.</p>
+    </details>
+    <details>
+        <summary>How do I place an order?</summary>
+        <p id="answer">An order can be placed via the contact page of this website which is via phone call, whatsapp or email. <br> <a class="cont" href="contact.html">Click here</a></p>
+    </details>
+     <details>
+        <summary>What's your cancellation/refund policy?</summary>
+        <p id="answer">Any order placed by the customer cannot be refunded unless on special circumstances which will be accounted for in due time. <br> <a class="cont" href="contact.html">Click here</a></p>
+    </details>
+   <footer><p>© JO'RIM CONFECTIONARY AND CATERING SERVICES 2026. </br>
+ALL RIGHTS RESERVED </p>
+<button  class="click-btn"  onclick="window.location.href='jorimhome.html'">Home</button>
+<button  class="click-btn"  onclick="window.location.href='about.html'">About</button>
+<button  class="click-btn"  onclick="window.location.href='contact.html'">Contact</button>
+<button  class="click-btn"  onclick="window.location.href='faq.html'">FAQ Page</button>
+</footer>
+</body>
+</html>
