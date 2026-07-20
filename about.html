@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
     <style type="text/css">
              @font-face {
             font-family: 'Sauce Tomato';
@@ -47,7 +46,7 @@
             src: url('Lato-Black.ttf') format('truetype');
         }
         body{
-            background-color: antiquewhite;
+            background: linear-gradient(135deg, white, antiquewhite, plum);
         }
         footer{
               background-color:#ab60c0;
@@ -80,52 +79,148 @@
         }
         .abt{
             color: plum;
-            text-align: center;
+            text-align: left;
             font-family: 'Lato-Black', sans-serif;
+            border-radius: 14px;
+            background-color:#ab60c0;
+            box-shadow:0 4px 8px black;
+            margin: 64px;
+            padding: 14px;
+            margin-right: 10%;
+            
             }
+        .abt3,.abt2{
+            text-align: center;
+            border: 14px;
+            color: plum;
+            font-family: 'Lato-Black', sans-serif;
+            border-radius: 14px;
+            background-color:#ab60c0;
+            box-shadow:0 4px 8px black;
+            margin: 50px;
+            padding: 10px;
+            margin-left: 10%;
+                }
+        .abt:hover,.abt2:hover,.abt3:hover{
+            background-color: purple;
+        }
+          
             .abt::first-letter{
-                font-size: 3em;
+                font-size: 2.6em;
                 font-weight: bold;
                 float: left;
-                line-height: 0.8;
-                margin-right: 1px;
+                line-height: 0.4;
+                margin-right: 0.7px;
                 font-family: 'Sauce Tomato', sans-serif;
             }
-
-        
+             .image{
+              display: block;
+              box-shadow: 0 4px 8px rgba(221, 136, 255, 0.4);
+              height: 100px;
+              width:100px;
+              object-fit: cover;
+              border-radius: 50%;
+              border:1px solid antiquewhite;
+              outline: 2px solid burlywood;
+              outline-offset: 4px;
+            }
+            .image:hover{
+                 display: block;
+              box-shadow: 0 4px 8px rgba(221, 136, 255, 0.4);
+              height: 200px;
+              width:200px;
+              object-fit: cover;
+              border-radius: 50%;
+              border:1px solid antiquewhite;
+              outline: 2px solid purple;
+              outline-offset: 4px;
+            }
+          .start{
+          align-items: center;
+          padding-top: 50px;
+          position: relative;
+         background-image: url(bakery-products-white-table.jpg);
+         background-size:cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          min-height: 60vh;
+          display: flex;
+          flex-direction: column;
+           justify-content: center;
+           border: none;
+           margin: none;
+        }
+        .start::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          height: 100%;
+          width: 100%;
+          background-color: rgba(221, 160, 221, 0.644); 
+          z-index: 0; 
+        }
+        .start *{
+          position:relative;
+          z-index: 1;
+        }
+        .start .hero-content{
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 16px;
+          z-index: 1;
+          position: relative;
+        }
+  
         .grt{
-            color:plum;
+            color:white;
             font-size: 23px;
             font-family: 'Cream Cake', sans-serif;
         }
         .imgcake{
             box-shadow: 0 4px 8px black;
               max-width: 100%;
-              height: auto;
+              max-height: 100%;   
+              border-radius: 14px;
+              border-right: auto;
+        }
+        .first-abt{
+            border-color:purple;
+            border-radius: 14px;
         }
     </style>
 </head>
 <body>
-    <h1><u><strong>About us</strong></u></h1>
-    
+         <div class="start">
+        <div class="hero-content"> 
+        <h1><u><strong>About us</strong></u></h1>
+     <img class="image" src="logo..png">
+     </div></div>
+     
+
     <p class="abt">Chef Grace F. Olatuja is a seasoned veteran in the catering and 
         confectionary industry. With over 20 years of experience, she stands out as a 
         mastermind of organization, conduction and art in catering. 
         She established Jo’rim Confectionary and Catering Services the year 2012, 
-        the reputation of over 13 plus years in this profession. 13 plus years in a particular
-         field is no joke. Her expertise has built many individuals in this noble profession.
+        the reputation of over 13 plus years in this profession.
+    </p>
+    <p class="abt2">13 plus years in a particular field is no joke. Her expertise has built many individuals in this noble profession.
           She specializes in catering services, event planning, training and consultation.
            Numerous reports have certified her ability to turn ‘water into wine’ in situations
             where there was a deficit in planning, her stepping in ensured discipline and 
-            promoted efficient output.
-    </p><img src="cakes.png" class="imgcake">
-    <p class="abt"> So, what can one speak of when referring to excellence
+            promoted efficient output.</p>
+    <img src="cakes.png" class="imgcake">
+    <p class="abt"> So, who can one speak of when referring to excellence
              in catering, event planning and professional confectionary services, if not 
              Chef Grace F. Olatuja. Her ability to embrace the tenets of catering and 
              confectionary as well as event planning is what makes her undeniably a seasoned 
              practitioner of this profession. Before establishing Jo’rim, she started off 
              practicing her God-given talents of baking and decorating at her church events,
-              family birthdays and personal projects. These endeavours established her 
+              family birthdays and personal projects. 
+                    </p>
+                    <p class="abt3">
+                        These endeavours established her 
               abilities and firmly rooted in the profession and by this, came the 
               establishment of Jo’rim Confectionary and Catering Services. Also, trainees are 
               given the opportunity to experience live commerce with respect to the 
@@ -133,14 +228,16 @@
                market system of the profession, thereby enabling professionalism in all wise. 
                 Some the services rendered by this institution can be found in the home page. 
                 Do well to check it out and reach out to us. 
-        </p>
-        <p class="grt">Shalom from Jo’rim.</p>
-    
+
+                    </p>
+        <p class="grt">Shalom from Jo'rim.</p>
+        
     <footer><p>© JO'RIM CONFECTIONARY AND CATERING SERVICES 2026. </br>
 ALL RIGHTS RESERVED </p>
 <button  class="click-btn"  onclick="window.location.href='jorimhome.html'">Home</button>
 <button  class="click-btn"  onclick="window.location.href='about.html'">About</button>
 <button  class="click-btn"  onclick="window.location.href='contact.html'">Contact</button>
+<button  class="click-btn"  onclick="window.location.href='faq.html'">FAQ Page</button>
 
 </footer>
 </body>
