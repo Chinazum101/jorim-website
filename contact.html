@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
     <style type="text/css">
               @font-face {
             font-family: 'Sauce Tomato';
@@ -19,13 +18,13 @@
             src: url('Cream Cake.otf') format('opentype');
         }
         body{
-            background-color: antiquewhite;
+            background: linear-gradient(135deg, white, antiquewhite, plum);
         }
         form{
             margin: auto;
             padding: 20px;
             text-align: center;
-            border: 1px solid plum;
+            border: 10px outset plum;
             border-radius: 8px;
             width: 400px;
         }
@@ -35,10 +34,10 @@
               text-align: center;
               font-size:10px;
               box-shadow:0 4px 8px black;
-              margin-top: 30px;
+              margin-top: 20px;
             }
             h1{
-                color: plum;
+                color: purple;
                 font-family:'Sauce Tomato',sans-serif;
                 text-align: center;
                 padding:none;
@@ -102,11 +101,88 @@
             font-family: 'Puffberry-Demo',sans-serif;
             color:#ab60c0;
         }
+            .image{
+              display: block;
+              box-shadow: 0 4px 8px rgba(221, 136, 255, 0.4);
+              height: 100px;
+              width:100px;
+              object-fit: cover;
+              border-radius: 50%;
+              border:1px solid antiquewhite;
+              outline: 2px solid burlywood;
+              outline-offset: 4px;
+            }
+            .image:hover{
+                 display: block;
+              box-shadow: 0 4px 8px rgba(221, 136, 255, 0.4);
+              height: 200px;
+              width:200px;
+              object-fit: cover;
+              border-radius: 50%;
+              border:1px solid antiquewhite;
+              outline: 2px solid purple;
+              outline-offset: 4px;
+            }
+          .start{
+          align-items: center;
+          padding-top: 50px;
+          position: relative;
+         background-image: url(bakery-products-white-table.jpg);
+         background-size:cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          min-height: 60vh;
+          display: flex;
+          flex-direction: column;
+           justify-content: center;
+           border: none;
+           margin: none;
+        }
+        .start::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          height: 100%;
+          width: 100%;
+          background-color: rgba(221, 160, 221, 0.644); 
+          z-index: 0; 
+        }
+        .start *{
+          position:relative;
+          z-index: 1;
+        }
+        .start .hero-content{
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 16px;
+          z-index: 1;
+          position: relative;
+        }
+        #contact{
+          color: purple;
+          font-family: 'Puffberry-Demo',sans-serif;
+          font-size: large;
+          background-color: transparent;
+          border-radius: 12px;
+          border-style: inset;
+          border-color: purple;
+          width: fit-content;
+          margin-top: 50px;
+          padding: 10px;
+        }
     </style>
 </head>
 <body>
-    <h1>Contact Us:</h1>
- <p> Phone numbers: 08034188171</p>
+     <div class="start">
+        <div class="hero-content"> 
+           <h1>Contact Us:</h1>
+
+     <img class="image" src="logo..png">
+     </div></div>
+     <br>
+     <br>
  <form>
     <div class="form-grp">
     <label>Fullname:    </label>
@@ -116,7 +192,7 @@
 
     <div class="form-grp">
   <label>Phone number:</label>
-    <input class="field-input"  type="number" placeholder="Enter your Phone number" required>
+    <input class="field-input"  type="tel" placeholder="Enter your Phone number" required>
 </div>
 
 
@@ -130,12 +206,15 @@
       Confectionaries and catering services" 
       class="msg-btn"><span>Send us a message</span></a>
 </div>
+<marquee> <p id="contact"> Reach out to us at +234 803 418 8171 </p>
+</marquee>
 
  <footer><p>© JO'RIM CONFECTIONARY AND CATERING SERVICES 2026. </br>
 ALL RIGHTS RESERVED </p>
 <button  class="click-btn"  onclick="window.location.href='jorimhome.html'">Home</button>
 <button  class="click-btn"  onclick="window.location.href='about.html'">About</button>
 <button  class="click-btn"  onclick="window.location.href='contact.html'">Contact</button>
+<button  class="click-btn"  onclick="window.location.href='faq.html'">FAQ Page</button>
 
 </footer>
 </body>
